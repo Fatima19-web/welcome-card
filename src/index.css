@@ -1,0 +1,58 @@
+/* Center screen */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #7f7fd5, #86a8e7, #91eae4);
+}
+
+/* Message Card */
+.message {
+  font-size: 32px;
+  font-weight: bold;
+  padding: 40px 60px;
+  border-radius: 25px;
+  width: 480px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  transition: 0.4s;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Icon styling */
+.icon {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+/* Success styling */
+.success {
+  background: linear-gradient(135deg, #00b09b, #96c93d);
+  border: 3px solid #63e37f;
+}
+
+/* Error styling */
+.error {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  border: 3px solid #ff847c;
+}
+
+/* Hover */
+.message:hover {
+  transform: scale(1.05);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
